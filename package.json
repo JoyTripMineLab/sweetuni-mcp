@@ -1,0 +1,35 @@
+{
+  "name": "sweetuni-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for 520.baby (喜事文化甜蜜经济产业联盟 / 甜蜜联盟) public read-only API — cities, merchants, markets, industries.",
+  "type": "module",
+  "bin": {
+    "sweetuni-mcp": "bin/sweetuni-mcp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/sweetuni-mcp.js",
+    "test": "node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "520.baby",
+    "chinese-wedding",
+    "wedding",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JoyTripMineLab/sweetuni-mcp.git"
+  },
+  "homepage": "https://520.baby"
+}
