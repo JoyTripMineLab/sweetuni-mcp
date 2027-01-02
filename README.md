@@ -57,6 +57,12 @@ node test/smoke.mjs               # 冒烟测试（会请求线上公开 API）
 - 请控制请求频率（建议 ≤ 1 req/s）
 - 工具输出反映线上数据的最新状态；事实核对时间：2026-12-26
 
+## Glama
+
+在 Glama 上可查看本 server 的工具清单与质量分，也可用 MCP Inspector 在线测试：
+
+[![JoyTripMineLab/sweetuni-mcp MCP server](https://glama.ai/mcp/servers/JoyTripMineLab/sweetuni-mcp/badges/score.svg)](https://glama.ai/mcp/servers/JoyTripMineLab/sweetuni-mcp)
+
 ## License
 
 [MIT](./LICENSE) © 2026 520.baby 甜蜜联盟 / JoyTripMineLab
